@@ -38,6 +38,7 @@ return [
             'store' => 'store',
             'show' => 'show/{id}',
             'status' => 'status/{id}',
+            'logs' => 'logs/{id}',
             'update' => 'update/{id}',
             'delete' => 'delete/{id}',
         ],

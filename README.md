@@ -357,8 +357,11 @@ $sdk->updateWireGuardInterface([
 // Fetch details of a specific interface
 $sdk->getWireGuardInterface(12);
 
-// Get connection status and activity logs for a specific interface
+// Get connection status for a specific interface
 $sdk->getWireGuardInterfaceStatus(12);
+
+// Get activity logs for a specific interface
+$sdk->getWireGuardInterfaceLogs(12);
 ```
 
 ---

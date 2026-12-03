@@ -57,6 +57,16 @@ class NetBill360WireGuardController
     }
 
     /**
+     * Show wire-guards logs
+     */
+    public function showLogs(int $id): mixed
+    {
+        return $this->client($this->token)
+            ->get(netbill360_url('wire-guards', 'logs', ['id' => $id]))
+            ->json();
+    }
+
+    /**
      * Update wire-guards
      */
     public function update(array $data, int $id): mixed

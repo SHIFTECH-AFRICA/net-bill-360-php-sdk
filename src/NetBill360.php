@@ -353,6 +353,12 @@ class NetBill360
         return (new NetBill360WireGuardController($this->token))->showStatus($id);
     }
 
+    /** Get Wire Guard Interface logs details by ID */
+    public function getWireGuardInterfaceLogs(int $id): mixed
+    {
+        return (new NetBill360WireGuardController($this->token))->showLogs($id);
+    }
+
     /** Update a Wire Guard Interface */
     public function updateWireGuardInterface(array $data, int $id): mixed
     {
